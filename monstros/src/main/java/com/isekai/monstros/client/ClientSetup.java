@@ -10,7 +10,6 @@ import net.minecraftforge.eventbus.api.SubscribeEvent;
 import net.minecraftforge.fml.common.Mod;
 import software.bernie.geckolib.model.DefaultedEntityGeoModel;
 import software.bernie.geckolib.renderer.GeoEntityRenderer;
-import software.bernie.geckolib.renderer.layer.AutoGlowingGeoLayer;
 
 @Mod.EventBusSubscriber(modid = MonsterMod.ID, bus = Mod.EventBusSubscriber.Bus.MOD, value = Dist.CLIENT)
 public class ClientSetup {
@@ -54,14 +53,7 @@ public class ClientSetup {
     }
 
     private static <T extends IsekaiMonster> void reg(EntityRenderersEvent.RegisterRenderers e, EntityType<T> type, String name, boolean head) {
-        e.registerEntityRenderer(type, ctx -> {
-            GeoEntityRenderer<T> r = new GeoEntityRenderer<T>(ctx,
-                    new DefaultedEntityGeoModel<T>(new ResourceLocation(MonsterMod.ID, name), head)) {
-                @Override
-                protected float getDeathMaxRotation(T entity) { return 0f; }
-            };
-            r.addRenderLayer(new AutoGlowingGeoLayer<>(r));
-            return r;
-        });
+        e.registerEntityRenderer(type, ctx -> new GeoEntityRenderer<>(ctx,
+                new DefaultedEntityGeoModel<>(new ResourceLocation(MonsterMod.ID, name), head)));
     }
 }
