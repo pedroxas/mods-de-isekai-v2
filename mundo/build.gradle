@@ -1,0 +1,2 @@
+evaluationDependsOn(':core')
+dependencies { compileOnly project(':core').sourceSets.main.output }
