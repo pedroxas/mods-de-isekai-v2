@@ -1,0 +1,18 @@
+{
+ "item.isekai_core.coin": "Moeda do Reino",
+ "key.categories.isekai": "Isekai",
+ "key.isekai.status": "Abrir Status",
+ "key.isekai.quests": "Ver missão atual",
+ "entity.isekai_core.guild_master": "Chefe da Guilda",
+ "item.isekai_core.guild_master_egg": "Ovo de Chefe da Guilda",
+ "entity.isekai_core.receptionist": "Recepcionista da Guilda",
+ "item.isekai_core.receptionist_egg": "Ovo de Recepcionista da Guilda",
+ "entity.isekai_core.blacksmith": "Ferreiro",
+ "item.isekai_core.blacksmith_egg": "Ovo de Ferreiro",
+ "entity.isekai_core.merchant": "Mercador",
+ "item.isekai_core.merchant_egg": "Ovo de Mercador",
+ "entity.isekai_core.guard": "Guarda do Reino",
+ "item.isekai_core.guard_egg": "Ovo de Guarda do Reino",
+ "entity.isekai_core.citizen": "Cidadão",
+ "item.isekai_core.citizen_egg": "Ovo de Cidadão"
+}

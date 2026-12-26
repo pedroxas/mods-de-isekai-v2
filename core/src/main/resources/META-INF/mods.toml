@@ -1,0 +1,7 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="isekai_core"
+version="3.0.0"
+displayName="Isekai Core (status e missoes)"
