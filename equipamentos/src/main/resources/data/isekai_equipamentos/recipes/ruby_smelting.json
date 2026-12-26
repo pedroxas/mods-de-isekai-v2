@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smelting",
+ "ingredient": {
+  "item": "isekai_equipamentos:ruby_ore"
+ },
+ "result": "isekai_equipamentos:ruby_ingot",
+ "experience": 1.0,
+ "cookingtime": 160
+}

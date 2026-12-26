@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " X ",
+  "XIX",
+  " S "
+ ],
+ "key": {
+  "X": {
+   "item": "isekai_equipamentos:demon_core"
+  },
+  "I": {
+   "item": "isekai_equipamentos:abyssal_ingot"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "isekai_equipamentos:hero_sword",
+  "count": 1
+ }
+}

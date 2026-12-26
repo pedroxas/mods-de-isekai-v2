@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:blasting",
+ "ingredient": {
+  "item": "isekai_equipamentos:mithril_ore"
+ },
+ "result": "isekai_equipamentos:mithril_ingot",
+ "experience": 1.0,
+ "cookingtime": 80
+}

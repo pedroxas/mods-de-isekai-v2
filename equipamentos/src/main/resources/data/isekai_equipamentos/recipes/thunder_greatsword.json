@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " X ",
+  "XIX",
+  " S "
+ ],
+ "key": {
+  "X": {
+   "item": "minecraft:copper_ingot"
+  },
+  "I": {
+   "item": "isekai_equipamentos:orichalcum_ingot"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "isekai_equipamentos:thunder_greatsword",
+  "count": 1
+ }
+}

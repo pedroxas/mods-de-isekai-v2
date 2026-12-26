@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:blasting",
+ "ingredient": {
+  "item": "isekai_equipamentos:abyssal_ore"
+ },
+ "result": "isekai_equipamentos:abyssal_ingot",
+ "experience": 1.0,
+ "cookingtime": 80
+}

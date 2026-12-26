@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " X ",
+  "XIX",
+  " S "
+ ],
+ "key": {
+  "X": {
+   "item": "minecraft:gold_ingot"
+  },
+  "I": {
+   "item": "isekai_equipamentos:orichalcum_ingot"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "isekai_equipamentos:holy_sword",
+  "count": 1
+ }
+}

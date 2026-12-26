@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " X ",
+  "XIX",
+  " S "
+ ],
+ "key": {
+  "X": {
+   "item": "isekai_equipamentos:mana_crystal"
+  },
+  "I": {
+   "item": "isekai_equipamentos:mithril_ingot"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "isekai_equipamentos:mana_blade",
+  "count": 1
+ }
+}

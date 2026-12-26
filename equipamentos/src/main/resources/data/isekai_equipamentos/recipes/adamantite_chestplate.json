@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "I I",
+  "III",
+  "III"
+ ],
+ "key": {
+  "I": {
+   "item": "isekai_equipamentos:adamantite_ingot"
+  }
+ },
+ "result": {
+  "item": "isekai_equipamentos:adamantite_chestplate",
+  "count": 1
+ }
+}

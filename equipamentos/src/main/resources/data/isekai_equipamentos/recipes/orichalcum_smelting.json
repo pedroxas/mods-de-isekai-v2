@@ -1,0 +1,9 @@
+{
+ "type": "minecraft:smelting",
+ "ingredient": {
+  "item": "isekai_equipamentos:orichalcum_ore"
+ },
+ "result": "isekai_equipamentos:orichalcum_ingot",
+ "experience": 1.0,
+ "cookingtime": 160
+}

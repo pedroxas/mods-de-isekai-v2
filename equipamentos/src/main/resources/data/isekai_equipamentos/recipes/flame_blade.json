@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " X ",
+  "XIX",
+  " S "
+ ],
+ "key": {
+  "X": {
+   "item": "minecraft:blaze_powder"
+  },
+  "I": {
+   "item": "isekai_equipamentos:ruby_ingot"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "isekai_equipamentos:flame_blade",
+  "count": 1
+ }
+}

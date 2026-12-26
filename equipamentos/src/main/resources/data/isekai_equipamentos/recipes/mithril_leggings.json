@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "III",
+  "I I",
+  "I I"
+ ],
+ "key": {
+  "I": {
+   "item": "isekai_equipamentos:mithril_ingot"
+  }
+ },
+ "result": {
+  "item": "isekai_equipamentos:mithril_leggings",
+  "count": 1
+ }
+}

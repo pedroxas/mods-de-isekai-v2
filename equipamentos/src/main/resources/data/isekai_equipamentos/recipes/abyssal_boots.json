@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "I I",
+  "I I"
+ ],
+ "key": {
+  "I": {
+   "item": "isekai_equipamentos:abyssal_ingot"
+  }
+ },
+ "result": {
+  "item": "isekai_equipamentos:abyssal_boots",
+  "count": 1
+ }
+}
