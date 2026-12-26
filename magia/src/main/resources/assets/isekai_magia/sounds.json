@@ -1,0 +1,52 @@
+{
+ "fire": {
+  "sounds": [
+   "isekai_magia:fire"
+  ]
+ },
+ "water": {
+  "sounds": [
+   "isekai_magia:water"
+  ]
+ },
+ "earth": {
+  "sounds": [
+   "isekai_magia:earth"
+  ]
+ },
+ "air": {
+  "sounds": [
+   "isekai_magia:air"
+  ]
+ },
+ "lightning": {
+  "sounds": [
+   "isekai_magia:lightning"
+  ]
+ },
+ "ice": {
+  "sounds": [
+   "isekai_magia:ice"
+  ]
+ },
+ "dark": {
+  "sounds": [
+   "isekai_magia:dark"
+  ]
+ },
+ "light": {
+  "sounds": [
+   "isekai_magia:light"
+  ]
+ },
+ "nature": {
+  "sounds": [
+   "isekai_magia:nature"
+  ]
+ },
+ "arcane": {
+  "sounds": [
+   "isekai_magia:arcane"
+  ]
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " EC",
+  " SE",
+  "S  "
+ ],
+ "key": {
+  "E": {
+   "item": "minecraft:snowball"
+  },
+  "C": {
+   "item": "isekai_equipamentos:mana_crystal"
+  },
+  "S": {
+   "item": "minecraft:stick"
+  }
+ },
+ "result": {
+  "item": "isekai_magia:ice_staff",
+  "count": 1
+ }
+}
