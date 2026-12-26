@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+[[mods]]
+modId="isekai_monstros"
+version="3.0.0"
+displayName="Isekai Monstros"
+[[dependencies.isekai_monstros]]
+modId="isekai_equipamentos"
+mandatory=true
+versionRange="[3.0.0,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.isekai_monstros]]
+modId="geckolib"
+mandatory=true
+versionRange="[4.4,)"
+ordering="AFTER"
+side="BOTH"
